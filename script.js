@@ -128,6 +128,57 @@
   const block = (title, html) => `<div class="case-block"><h3>${title}</h3><div>${html}</div></div>`;
   const list = arr => `<ul>${arr.map(x => `<li>${x}</li>`).join('')}</ul>`;
 
+  /* full text of the Sphere documentary script: [scene, timecode, paragraphs] */
+  const SPHERE = [
+    ['Opening', '0:00 – 0:45', [
+      'In the heart of Las Vegas, where spectacle is currency and innovation is tradition, stands a monument that has redefined both, and perhaps redefined financial risk as well. The Sphere. A 366-foot-tall, 516-foot-wide orb that dominates the desert skyline. The largest spherical structure on Earth. The most technologically advanced entertainment venue ever constructed. And potentially, one of the most expensive miscalculations in entertainment history.',
+      'This is the story of ambition meeting reality. Of vision colliding with balance sheets. Of how the most expensive entertainment venue in Las Vegas history, costing $2.3 billion to build, has become a financial black hole, losing over half a billion dollars in its first year of operation.']],
+    ['Chapter 1: The Promise', '0:45 – 2:15', [
+      'When Madison Square Garden Company unveiled the Sphere project in February 2018, the promise was revolutionary. Executive Chairman and CEO James Dolan envisioned nothing less than a new entertainment medium: a venue that would transform how humanity experiences live performance.',
+      'The specifications were staggering. Seventeen thousand six hundred seats. Twenty thousand total capacity. A 16K resolution wraparound interior LED screen, the highest resolution display on the planet. Speakers equipped with beamforming and wave field synthesis technologies, capable of delivering individualized audio experiences to different sections of the audience. Four-dimensional physical effects that would make seats vibrate in sync with the performance.',
+      'The exterior, dubbed the Exosphere, would feature 580,000 square feet of LED displays, making it the world\'s largest screen. One point two million LED pucks, spaced eight inches apart. Each puck containing 48 individual LED diodes, each capable of displaying 256 million different colors.',
+      'The original budget? One point two billion dollars. A substantial investment, certainly, but one that promised to revolutionize entertainment and generate returns through multiple revenue streams: ticket sales, sponsorships, advertising, and eventually, franchise locations worldwide.',
+      'But as construction commenced, those numbers began to shift. And they would continue shifting, relentlessly upward, for the next five years.']],
+    ['Chapter 2: Cost Explosion', '2:15 – 3:45', [
+      'By February 2020, before a single LED was installed, the estimated cost had already climbed to $1.66 billion, a 38% increase attributed to design enhancements and guest experience improvements. Then came March 2020, and the COVID-19 pandemic brought construction to a complete halt.',
+      'When work resumed, the global landscape had fundamentally changed. The 2021–2023 supply chain crisis sent material costs soaring. The inflation surge of 2021–2022 drove labor expenses through the roof. The project\'s complexity, the fact that nothing like this had ever been attempted before, meant constant problem-solving, constant adjustments, constant additional costs.',
+      'By May 2023, with opening day approaching, the company announced the final figure to the Securities and Exchange Commission: $2.3 billion. Nearly double the original estimate. More than the $1.9 billion Allegiant Stadium. The most expensive entertainment venue in Las Vegas Valley history.',
+      'SEC filings cited the "overall complexity of the project" for the increase. By May 9, 2023, actual construction costs paid totaled approximately $2.08 billion, net of $65 million received from The Venetian Resort.',
+      'The financial architecture supporting this massive investment was equally complex. Sphere Entertainment Company had been spun off from Madison Square Garden Entertainment, creating a separate financial entity. The company sold its 66.9% stake in Tao Group Hospitality for $550 million to enhance flexibility and reduce debt. As of September 30, 2023, the company maintained $230 million in cash reserves and a $65 million delayed draw term loan facility.']],
+    ['Chapter 3: The Opening Act', '3:45 – 5:15', [
+      'September 29, 2023. The Sphere opened with U2 performing their album "Achtung Baby" in a residency that would become the stuff of legend. Every single show sold out. Critics raved. Social media exploded with footage of the mind-bending visuals. The world was watching.',
+      'The numbers from that first quarter told a deceptively simple story. Sphere Entertainment Company reported $118 million in revenues, $7.8 million from Sphere itself in just those first few days. Of that, $4.1 million came from event-related revenue, primarily the two U2 concerts, and $2.6 million from sponsorship, signage, and advertising on the Exosphere.',
+      'But beneath those top-line numbers lurked a more troubling reality. The Sphere segment posted an operating loss of $98.4 million in that first quarter. Company officials attributed it to "higher depreciation and amortization, direct operating expenses, and selling, general and administrative costs." Direct operating expenses included $2.1 million just for The Sphere Experience and advertising for Darren Aronofsky\'s film "Postcard From Earth."',
+      'The margins on The Sphere Experience were supposed to be the secret weapon. As Dolan explained to investors:',
+      '“The margin on it is really, really high because you\'ve already invested in the building. You\'ve already invested in the content, the creation of the content. The actual cost of running the Experience is very, very low.”',
+      'Yet the losses continued to mount.']],
+    ['Chapter 4: The Reality Check', '5:15 – 7:00', [
+      'By the quarter ending December 31, 2023, the Sphere\'s first full quarter of operation, the financial picture had clarified, and it was sobering. The venue generated $167.8 million in revenue. Nearly half of that, $92.9 million, came from 191 performances of The Sphere Experience, including tours and viewings of "Postcard From Earth." Concerts accounted for $55.2 million. Advertising on the Exosphere and suite license fees totaled $17.5 million.',
+      'Against those revenues stood an operating loss of $193.9 million.',
+      'To put that in perspective: for every dollar the Sphere earned, it lost more than a dollar.',
+      'The total included a significant non-cash impairment charge of $116.5 million related to the company\'s decision to abandon plans for a London Sphere. Five years of planning, terminated. The writedown necessary.',
+      'But even without that one-time charge, the operational losses were staggering. MSG Networks, the company\'s regional sports network business, generated $146.4 million in revenue that quarter, declining 12.5% from the prior year, but still managed to provide $37.3 million of the company\'s total $51.4 million in adjusted operating income. The Sphere, despite all its revolutionary technology and sold-out shows, was a money furnace.']],
+    ['Chapter 5: The Pattern Emerges', '7:00 – 8:30', [
+      'As fiscal 2024 progressed, the pattern became undeniable. Quarter after quarter, the Sphere dazzled audiences while devastating balance sheets.',
+      'In the fourth quarter of fiscal 2024, covering April through June, the venue generated $151.2 million in revenue across 208 performances of The Sphere Experience. Dead & Company performed their residency. The Eagles began their 28-show run. UFC 306 became the highest-grossing event in the Sphere\'s first year.',
+      'The operating loss? $104.5 million. An increase of $9.3 million compared to the prior year quarter.',
+      'Selling, general and administrative expenses alone hit $102.1 million, a 13% increase driven by higher employee compensation, benefits, and professional fees. Critics pointed to this figure as evidence of poor management, of a bloated cost structure that the revenue model simply couldn\'t support.',
+      'When the full fiscal year 2024 numbers emerged in November, they told the complete story: The Sphere had posted operating losses exceeding $507 million in its first year of operation.',
+      'CEO Jim Dolan, facing increasingly skeptical investors and analysts, compared the first year to making "the first pancake."',
+      '“It\'s the first time we\'ve done it, and we\'ve learned, and we\'re getting better at it. I wish that the day we lit it up, that we knew exactly how to run it, exactly how to sell it, and exactly how to program it. But that\'s just not the case.”']],
+    ['Chapter 6: The Path Forward', '8:30 – 10:00', [
+      'The company\'s strategy for recovery hinges on several key elements. First, maximizing utilization. Dolan envisions running two Sphere Experience shows plus a concert all in the same day.',
+      '“If we can keep pursuing this side by side… that\'s pretty good use of the capital. It\'s going to generate a lot of revenue and I\'d probably do that all day long until the cows come home.”',
+      'Second, expanding the franchise model. In late 2024, Sphere Entertainment and the Department of Culture and Tourism in Abu Dhabi announced plans for a second Sphere in the United Arab Emirates capital, fully financed by a local partner. Dolan has stated the company is also "working on the architecture for a smaller sphere" in the 5,000-seat range, compared to the 17,600-seat Las Vegas venue, deployable to more markets.',
+      'Third, optimizing the advertising revenue stream. The Exosphere was projected to generate over $100 million annually in advertising revenue. The reality in fiscal 2024 fourth quarter? Just $15 million, 40% below projections.',
+      'Financial analyst Steve Budin offered a measured perspective: "The entertainment business is very risky, but for them to recover their investment in three to five years would not surprise me at all." Yet with losses exceeding half a billion dollars in year one against a $2.3 billion construction cost, the mathematics of recovery remain daunting.',
+      'By late 2024, as the company reported its fiscal first quarter results, Sphere Entertainment generated $227.9 million in revenue, nearly double the prior year quarter. The Sphere segment alone posted operating losses of $125.1 million, while the entire company carried $534 million in debt related to the Las Vegas venue.',
+      'The Eagles continued their residency. V-U2, a concert film documenting U2\'s historic run, joined the roster. Millions of visitors had now experienced the venue. Reviews remained ecstatic. The Sphere had undeniably become a landmark, an icon, a must-see destination.',
+      'But it remained, fundamentally, a $2.3 billion question mark. A testament to human ambition and technological achievement. And a stark reminder that in the entertainment business, even the most spectacular vision must ultimately answer to the balance sheet.',
+      'The journey, as Jim Dolan said, is just beginning. Whether that journey leads to profitability or becomes a cautionary tale about the limits of spectacle remains to be seen.',
+      'This has been the story of the Sphere. The future is watching.']]
+  ];
+
   const CASES = {
     realme: {
       tags: ['Google Ads · Search', 'Simulated · No real spend'],
@@ -270,6 +321,15 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
           <div class="writing-item"><div><b>Microsoft / Xbox: a leadership perspective</b><span>Editorial draft</span></div><a class="btn btn-outline" href="assets/docs/xbox-draft.pdf" target="_blank" rel="noopener">Read ↗</a></div>
         </div>`) +
         block('Also built', list(['A CXO LinkedIn content strategy covering audience, executive positioning, formats and cadence.', 'A company LinkedIn strategy with distribution recommendations.', 'A 30-day guest-posting plan and a database of publishing platforms.']))
+    },
+    sphere: {
+      tags: ['YouTube · Documentary script', 'Written by Daipayan Mitra'],
+      title: 'The Las Vegas Sphere: a $2.3 billion gamble',
+      lead: 'A 10-minute YouTube documentary on how the most expensive entertainment venue in Las Vegas history became a financial black hole, told in six timed chapters and built on SEC filings and earnings calls.',
+      kpis: [['10 min', 'Runtime'], ['1,350', 'Words'], ['6', 'Timed chapters'], ['$2.3B', 'The number the story turns on']],
+      body: `<div class="script-read">${SPHERE.map(([scene, time, paras]) =>
+        `<div class="scene"><span>${scene}</span><i>${time}</i></div>${paras.map(p => p.startsWith('“') ? `<blockquote>${p}</blockquote>` : `<p>${p}</p>`).join('')}`).join('')}</div>` +
+        `<div class="case-actions" style="justify-content:center"><a class="btn btn-outline" href="https://docs.google.com/document/d/1cJB_GYcqfgRXcBWpNRCDVOB8b_f5Gmv2/edit" target="_blank" rel="noopener">Open in Google Docs ↗</a></div>`
     }
   };
 
@@ -296,4 +356,43 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     card.addEventListener('click', () => openCase(card.dataset.case));
     card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCase(card.dataset.case); } });
   });
+
+  /* ---------- ad film: load the player only when asked ---------- */
+  $$('[data-film]').forEach(btn => btn.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = btn.dataset.film;
+    f.title = 'Cold Coffee ad film';
+    f.allow = 'autoplay; fullscreen';
+    f.allowFullscreen = true;
+    btn.replaceWith(f);
+  }));
+
+  /* ---------- certificates: floating preview that follows the cursor ---------- */
+  const prev = $('.cred-preview');
+  if (prev && matchMedia('(hover: hover) and (pointer: fine)').matches && innerWidth > 860) {
+    const pimg = $('img', prev);
+    let x = 0, y = 0, cx = 0, cy = 0, raf = 0;
+    const loop = () => {
+      cx += (x - cx) * 0.18; cy += (y - cy) * 0.18;
+      prev.style.left = cx + 'px'; prev.style.top = cy + 'px';
+      raf = (Math.abs(x - cx) > 0.3 || Math.abs(y - cy) > 0.3) ? requestAnimationFrame(loop) : 0;
+    };
+    const move = e => {
+      // keep the card inside the viewport, offset to the right of the pointer
+      const w = prev.offsetWidth || 340, h = prev.offsetHeight || 260;
+      x = Math.min(e.clientX + w / 2 + 30, innerWidth - w / 2 - 16);
+      y = Math.max(h / 2 + 16, Math.min(e.clientY, innerHeight - h / 2 - 16));
+      if (!raf) raf = requestAnimationFrame(loop);
+    };
+    $$('.cred').forEach(row => {
+      row.addEventListener('mouseenter', e => {
+        pimg.src = row.dataset.preview;
+        prev.classList.toggle('port', row.dataset.shape === 'port');
+        move(e); cx = x; cy = y; prev.style.left = cx + 'px'; prev.style.top = cy + 'px';
+        prev.classList.add('on');
+      });
+      row.addEventListener('mousemove', move);
+      row.addEventListener('mouseleave', () => prev.classList.remove('on'));
+    });
+  }
 })();
