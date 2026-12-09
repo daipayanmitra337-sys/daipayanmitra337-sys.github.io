@@ -181,12 +181,12 @@
 
   const CASES = {
     realme: {
-      tags: ['Google Ads · Search', 'Simulated · No real spend'],
+      tags: ['Performance marketing · Google Ads Search', 'Simulated · No real spend'],
       title: 'realme Buds Air8: a non-brand Search campaign',
       lead: 'I planned and built a Google Search campaign in a Google Ads account, explaining every setting, and judged each decision against break-even economics instead of clicks.',
       notice: 'Simulated campaign built 5–9 Dec 2026. It was not published and no money was spent. Margin, fulfilment cost and conversion rate are my assumptions.',
       kpis: [['₹612.50', 'Profit per order = break-even CPA'], ['₹12.25', 'Break-even CPC at 2% CVR'], ['5.88×', 'Break-even ROAS'], ['₹9,000/day', 'Budget = 14.7× break-even CPA']],
-      body: block('The problem', '<p>Buds Air8 launched at ₹3,599 in India’s most crowded audio price band (₹3,000–5,000), where shoppers search by price, for example “best earbuds under 4000”.</p>') +
+      body: block('Market research', '<p>Buds Air8 launched at ₹3,599 in India’s most crowded audio price band (₹3,000–5,000), where shoppers search by price, for example “best earbuds under 4000”.</p>') +
         block('My angle', '<p>Win price-band comparison searches with honest, number-led ads, and test every keyword and budget decision against break-even.</p>') +
         block('Unit economics', `<div class="code">Price incl. GST              ₹3,599
 Price excl. 18% GST          ₹3,050
@@ -212,7 +212,7 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     },
 
     linksoft: {
-      tags: ['SEO · Distribution · LinkedIn', 'Real internship work'],
+      tags: ['SEO · Competitor research · LinkedIn', 'Real internship work'],
       title: 'Linksoft: an organic distribution system',
       lead: 'At Linksoft Technologies I ran on-page and off-page SEO for a Webflow site and built a repeatable system for publishing and syndicating content, then tracked the results in GA4.',
       kpis: [['88 → 97', 'On-page SEO score'], ['1.3K → 2.4K', 'Backlinks'], ['10 → 13', 'Domain authority'], ['+4,008', 'LinkedIn followers in 6 months']],
@@ -233,13 +233,14 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     },
 
     marshall: {
-      tags: ['Launch strategy · GTM', 'Coursework · Spinnaker Analytics'],
+      tags: ['Market research · Launch GTM · Performance plan', 'Coursework · Spinnaker Analytics'],
       title: 'Marshall Motif II: Project “Soundstage”',
       lead: 'A simulated India launch plan for Marshall’s Motif II earbuds, combining audience identity, creative direction and a phased search, social, email and video plan.',
       notice: 'A learning project. Campaigns, creative and partnerships are proposals, and the ROAS figure is a planning target, not a result.',
       kpis: [['4.0×', 'Modeled ROAS target'], ['₹1.5 Cr', 'Proposed budget'], ['3', 'Phases: awareness → engagement → conversion']],
       body: block('The brief', '<p>Launch Marshall Motif II in India using creative positioning and a coordinated mix of search, social, email and video.</p>') +
         block('Approach', list([
+          'Market research first: audience personas, keyword research and Google Trends demand for premium earbuds in India.',
           'Targeted an audience driven by creative identity, visual style and sound.',
           'Organised content into awareness, engagement and conversion phases.',
           'Proposed Search and video campaigns that link product discovery to purchase intent.',
@@ -256,7 +257,7 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     },
 
     jaypore: {
-      tags: ['D2C · Home décor', 'Coursework · Spinnaker Analytics'],
+      tags: ['Market research · D2C · Performance plan', 'Coursework · Spinnaker Analytics'],
       title: 'Jaypore: heritage meets digital',
       lead: 'A simulated digital marketing proposal for an artisanal home décor brand, linking craft-led storytelling to a structured channel strategy.',
       notice: 'A learning project. The ₹4 lakh/month pilot and 4.2× ROAS are planning assumptions, not money spent or returns achieved.',
@@ -279,7 +280,7 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     },
 
     sienna: {
-      tags: ['Full-funnel · Local', 'Capstone · Boston Institute of Analytics'],
+      tags: ['Market research · Full-funnel performance', 'Capstone · Boston Institute of Analytics'],
       title: 'Sienna Store & Cafe: “Maati to Menu”',
       lead: 'My diploma capstone: a full digital strategy for a Kolkata cafe and artisan store, built around a storytelling idea that connects diners to the farmers and potters behind each plate.',
       notice: 'An academic capstone. Budgets and KPIs are planned targets.',
@@ -356,6 +357,12 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     card.addEventListener('click', () => openCase(card.dataset.case));
     card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCase(card.dataset.case); } });
   });
+
+  /* ---------- focus cards jump to the work grid, pre-filtered ---------- */
+  $$('[data-jump]').forEach(a => a.addEventListener('click', () => {
+    const chip = $(`.chip[data-filter="${a.dataset.jump}"]`);
+    if (chip) chip.click();
+  }));
 
   /* ---------- ad film: load the player only when asked ---------- */
   $$('[data-film]').forEach(btn => btn.addEventListener('click', () => {
