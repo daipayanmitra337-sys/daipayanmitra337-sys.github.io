@@ -173,7 +173,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .stage .mega .w:nth-child(2) { animation-delay: .5s; }
 .stage .mega .w:nth-child(3) { animation-delay: .65s; }
 .stage-lead { font-size: 18px; max-width: 430px; margin: 22px 0 26px; color: rgba(255,255,255,.92); }
-.stage-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.stage-actions { display: flex; gap: 12px; flex-wrap: wrap; max-width: 430px; }
 .toolbelt { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 34px; }
 .toolbelt span { font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 7px 11px; border-radius: 99px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); }
 
