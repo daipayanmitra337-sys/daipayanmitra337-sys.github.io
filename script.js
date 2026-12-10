@@ -69,7 +69,7 @@
   $$('.chip').forEach(ch => ch.addEventListener('click', () => {
     $$('.chip').forEach(c => { c.classList.toggle('is-on', c === ch); c.setAttribute('aria-selected', c === ch); });
     const f = ch.dataset.filter;
-    $$('.bento .card').forEach(card => card.classList.toggle('is-hidden', f !== 'all' && !card.dataset.cat.split(' ').includes(f)));
+    $$('.projects .proj').forEach(card => card.classList.toggle('is-hidden', f !== 'all' && !card.dataset.cat.split(' ').includes(f)));
   }));
 
   /* ---------- tilt + magnetic (pointer devices only) ---------- */
@@ -401,5 +401,31 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
       row.addEventListener('mousemove', move);
       row.addEventListener('mouseleave', () => prev.classList.remove('on'));
     });
+  }
+
+  /* ---------- About: photo carousel (centre in colour, sides in grey) ---------- */
+  const people = $$('.person');
+  if (people.length) {
+    let cur = 1;
+    const place = () => {
+      const n = people.length, w = innerWidth < 640 ? 0.9 : 1.04;
+      people.forEach((p, i) => {
+        let d = i - cur;
+        if (d > n / 2) d -= n;
+        if (d < -n / 2) d += n;
+        const ad = Math.abs(d);
+        p.style.setProperty('--x', `${d * w * p.offsetWidth}px`);
+        p.style.setProperty('--s', ad === 0 ? 1 : 0.86);
+        p.style.setProperty('--o', ad > 2 ? 0 : ad === 2 ? 0.55 : 1);
+        p.style.setProperty('--z', 10 - ad);
+        p.classList.toggle('is-on', ad === 0);
+        p.setAttribute('aria-hidden', ad !== 0);
+      });
+    };
+    const go = dir => { cur = (cur + dir + people.length) % people.length; place(); };
+    $$('.people-nav .round').forEach(b => b.addEventListener('click', () => go(+b.dataset.dir)));
+    people.forEach((p, i) => p.addEventListener('click', () => { if (i !== cur) { cur = i; place(); } }));
+    addEventListener('resize', place);
+    place();
   }
 })();
