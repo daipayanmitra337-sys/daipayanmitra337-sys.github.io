@@ -34,9 +34,17 @@
 
   const sections = $$('main section[id]');
   const spy = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) $$('.nav-links a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    if (!e.isIntersecting) return;
+    $$('.nav-links a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    // on narrow screens the link row scrolls sideways: keep the current section's link in view
+    const act = $('.nav-links a.active');
+    if (act && links.scrollWidth > links.clientWidth) links.scrollTo({ left: act.parentElement.offsetLeft - (links.clientWidth - act.offsetWidth) / 2, behavior: 'smooth' });
   }), { rootMargin: '-45% 0px -50% 0px' });
   sections.forEach(s => spy.observe(s));
+  const edge = () => links.classList.toggle('at-end', links.scrollLeft + links.clientWidth >= links.scrollWidth - 2);
+  links.addEventListener('scroll', edge, { passive: true });
+  addEventListener('resize', edge);
+  edge();
 
   /* ---------- reveal + counters ---------- */
   const fmt = (n, dec, comma) => { const s = n.toFixed(dec); return comma ? Number(s).toLocaleString('en-IN') : s; };
@@ -103,14 +111,13 @@
   }
 
   /* ---------- horizontal strip drag ---------- */
-  const strip = $('.strip');
-  if (strip) {
+  $$('.strip').forEach(strip => {
     let down = false, sx = 0, sl = 0, moved = false;
     strip.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = strip.scrollLeft; });
     addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 5) { moved = true; strip.classList.add('dragging'); } strip.scrollLeft = sl - dx; });
     addEventListener('pointerup', () => { down = false; strip.classList.remove('dragging'); });
     strip.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); } }, true);
-  }
+  });
 
   /* ---------- lightbox ---------- */
   const lb = $('.lightbox'), lbImg = $('img', lb), lbCap = $('.lb-cap', lb);
