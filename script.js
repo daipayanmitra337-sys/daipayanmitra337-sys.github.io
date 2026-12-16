@@ -240,27 +240,38 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
     },
 
     marshall: {
-      tags: ['Market research · Launch GTM · Performance plan', 'Coursework · Spinnaker Analytics'],
-      title: 'Marshall Motif II: Project “Soundstage”',
-      lead: 'A simulated India launch plan for Marshall’s Motif II earbuds, combining audience identity, creative direction and a phased search, social, email and video plan.',
-      notice: 'A learning project. Campaigns, creative and partnerships are proposals, and the ROAS figure is a planning target, not a result.',
-      kpis: [['4.0×', 'Modeled ROAS target'], ['₹1.5 Cr', 'Proposed budget'], ['3', 'Phases: awareness → engagement → conversion']],
-      body: block('The brief', '<p>Launch Marshall Motif II in India using creative positioning and a coordinated mix of search, social, email and video.</p>') +
-        block('Approach', list([
-          'Market research first: audience personas, keyword research and Google Trends demand for premium earbuds in India.',
-          'Targeted an audience driven by creative identity, visual style and sound.',
-          'Organised content into awareness, engagement and conversion phases.',
-          'Proposed Search and video campaigns that link product discovery to purchase intent.',
-          'Planned for risks including ad fatigue, product returns and stock delays.'
+      tags: ['Go-to-market · Media plan · Market research', 'Mock campaign · 30 days'],
+      title: 'Marshall Motif II: “The Soundstage is yours.”',
+      lead: 'A go-to-market and media plan to relaunch the Marshall Motif II A.N.C. in India. One budget, one price and one set of numbers that tie every channel from impressions to ROAS.',
+      notice: 'A mock campaign for practice. All figures are hypothetical planning assumptions, nothing was run, and it is not affiliated with Marshall.',
+      kpis: [['₹1.5 Cr', 'Budget, 30 days'], ['₹17,999', 'Realised price (MRP ₹19,999)'], ['3,500', 'Planned units'], ['4.2×', 'Planned blended ROAS (floor 4.0×)'], ['₹4,286', 'Blended cost per order']],
+      body: block('The brief', '<p>Position the Motif II A.N.C. as the premium “Rock &amp; Roll” alternative in India, at a realised price of ₹17,999, and sell 3,500 units in 30 days for ₹6.30 Cr revenue.</p>') +
+        block('How I built it', list([
+          '<b>Market research:</b> verified the product and price against Indian listings, mapped where Marshall wins against AirPods, Sony, Nothing and Sennheiser, and found the gap is emotional, not technical.',
+          '<b>Audience:</b> three personas (Aria, Leo and Vikram) for urban creatives and techies aged 24–40, each with their own share of the 3,500 units.',
+          '<b>Channels:</b> every channel has one job and one row in the P&amp;L: Google Search, Shopping &amp; PMax, Meta prospecting and retargeting, YouTube, marketplaces, creators, email and WhatsApp.',
+          '<b>Creative:</b> a brand voice (Jax Miller), a 30-day calendar in three phases, a teaser-challenge-countdown social plan, three pre-launch emails and one shoot cut thirty ways.',
+          '<b>Numbers that multiply out:</b> impressions, CPM, CTR, clicks, CPC, conversion rate, orders, CPA and ROAS for every channel, adding up to 3,500 orders and ₹1.5 Cr.',
+          '<b>Risk:</b> a floor of 4.0× (3,334 units), scenarios down to −10%, six risks with triggers and owners, and a ₹6L reserve released only at the Day 17 checkpoint.'
         ])) +
         block('From the deck', g([
-          ['assets/work/marshall-11.webp', 'Persona: Aria Sen'],
-          ['assets/work/marshall-16.webp', 'Phased launch calendar'],
-          ['assets/work/marshall-19.webp', 'Keyword research'],
-          ['assets/work/marshall-28.webp', 'Pre-launch email concepts'],
-          ['assets/work/marshall-33.webp', 'Video teaser concepts']
+          ['assets/work/marshall/s02.jpg', 'Four numbers run everything'],
+          ['assets/work/marshall/s03.jpg', 'Executive summary'],
+          ['assets/work/marshall/s08.jpg', 'The gap is emotional, not technical'],
+          ['assets/work/marshall/s11.jpg', 'Three personas'],
+          ['assets/work/marshall/s13.jpg', 'Targeting map'],
+          ['assets/work/marshall/s14.jpg', 'Every channel has one job'],
+          ['assets/work/marshall/s17.jpg', '30-day calendar'],
+          ['assets/work/marshall/s19.jpg', 'Keyword research'],
+          ['assets/work/marshall/s20.jpg', 'Search, Shopping and PMax plan'],
+          ['assets/work/marshall/s26.jpg', 'Meta prospecting and retargeting'],
+          ['assets/work/marshall/s27.jpg', 'Email plan'],
+          ['assets/work/marshall/s36.jpg', 'Budget allocation'],
+          ['assets/work/marshall/s37.jpg', 'Channel P&L'],
+          ['assets/work/marshall/s39.jpg', 'Unit economics and scenarios'],
+          ['assets/work/marshall/s41.jpg', 'Six risks, six triggers']
         ])) +
-        block('Slides', `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-selected-work.pdf" target="_blank" rel="noopener">Selected slides PDF ↗</a></div>`)
+        block('Full deck', `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-india-relaunch-plan.pdf" target="_blank" rel="noopener">Open the 42-slide plan (PDF) ↗</a></div>`)
     },
 
     jaypore: {
