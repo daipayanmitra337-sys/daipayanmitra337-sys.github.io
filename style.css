@@ -362,11 +362,18 @@ dialog::backdrop { background: rgba(19,27,25,.7); backdrop-filter: blur(6px); }
 .case-block ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 10px; }
 .case-block li { padding-left: 24px; position: relative; }
 .case-block li::before { content: "✦"; position: absolute; left: 0; color: var(--blue); }
+.case-block > div { min-width: 0; }
+@media (max-width: 760px) { .case-block { grid-template-columns: 1fr; gap: 12px; } .case-block h3 { font-size: 24px; } .case-gallery { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } }
 .case-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .case-gallery button { border: 0; padding: 0; background: #fff; border-radius: 16px; overflow: hidden; text-align: left; transition: transform .3s var(--ease); }
 .case-gallery button:hover { transform: translateY(-4px); }
 .case-gallery img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
 .case-gallery.square img { aspect-ratio: 1; }
+.case-gallery.doc img { aspect-ratio: 3/4; object-position: top; }
+.case-sub { margin: 6px 0 14px; padding: 18px 20px; border-radius: 18px; background: var(--mist); }
+.case-sub .case-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 12px; margin: 12px 0 4px; }
+.case-sub .case-facts b { display: block; font-family: 'Instrument Serif', serif; font-size: 30px; font-weight: 400; line-height: 1.1; }
+.case-sub .case-facts small { font-size: 12px; color: var(--muted); }
 .case-gallery span { display: block; padding: 10px 12px; font-size: 13px; font-weight: 600; }
 .case-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 14px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid transparent; }

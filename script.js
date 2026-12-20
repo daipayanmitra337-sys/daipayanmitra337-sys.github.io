@@ -271,7 +271,39 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
           ['assets/work/marshall/s39.jpg', 'Unit economics and scenarios'],
           ['assets/work/marshall/s41.jpg', 'Six risks, six triggers']
         ])) +
-        block('Full deck', `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-india-relaunch-plan.pdf" target="_blank" rel="noopener">Open the 42-slide plan (PDF) ↗</a></div>`)
+        block('Full deck', `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-india-relaunch-plan.pdf" target="_blank" rel="noopener">Open the 42-slide plan (PDF) ↗</a></div>`) +
+        block('Mockup campaign: Google Search', `<div class="case-sub">
+          <p>I then took the plan into a real Google Ads account and built its Search lines step by step: a <b>Brand</b> campaign and a <b>Competitor &amp; Alternative</b> campaign, with a third (Category) in progress. Both were published and paused straight away, so no money was spent and there are no performance results.</p>
+          <div class="case-facts">
+            <div><b>₹6,101</b><small>Break-even CPA (40% margin assumed)</small></div>
+            <div><b>2.95×</b><small>Break-even ROAS</small></div>
+            <div><b>35</b><small>Keywords across 4 ad groups</small></div>
+            <div><b>2 + 1</b><small>Campaigns built + in progress</small></div>
+          </div></div>` +
+          list([
+            '<b>Unit economics first:</b> removed GST, worked out profit per sale and the break-even CPA and ROAS, then checked the deck’s Search targets against them.',
+            '<b>Tested the deck:</b> Keyword Planner showed brand searches of about 6,650 a month, not the 25,000 the deck implied, and the competitor budget was about three times Google’s recommendation.',
+            '<b>Account build:</b> a shared conversion action, campaign settings, keywords and match types, negative keyword lists, responsive search ads with 15 headlines each, sitelinks, callouts and a structured snippet.',
+            '<b>Trademark call:</b> rival brand names used as keywords only, never in ad text, after checking Google’s trademark policy.',
+            '<b>Quality check:</b> audited my own build from screenshots and logged the wizard defaults that caused mistakes, with the fixes.'
+          ]) +
+          g([
+            ['assets/work/marshall/gs01.jpg', 'Cover'],
+            ['assets/work/marshall/gs02.jpg', 'Summary'],
+            ['assets/work/marshall/gs03.jpg', 'Unit economics and the deck’s targets'],
+            ['assets/work/marshall/gs04.jpg', 'Conversion action'],
+            ['assets/work/marshall/gs05.jpg', 'Campaign 1: Brand'],
+            ['assets/work/marshall/gs06.jpg', 'Brand: negatives and assets'],
+            ['assets/work/marshall/gs07.jpg', 'Campaign 2: Competitor & Alternative'],
+            ['assets/work/marshall/gs08.jpg', 'Competitor: keywords and assets'],
+            ['assets/work/marshall/gs09.jpg', 'Ad copy and the trademark decision'],
+            ['assets/work/marshall/gs10.jpg', 'Negative keywords by ad group'],
+            ['assets/work/marshall/gs11.jpg', 'Negative keywords, continued'],
+            ['assets/work/marshall/gs12.jpg', 'Budget, forecasts and what I’d watch'],
+            ['assets/work/marshall/gs13.jpg', 'Quality-check log'],
+            ['assets/work/marshall/gs14.jpg', 'Limits and next steps']
+          ]).replace('case-gallery', 'case-gallery doc') +
+          `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-google-search-case-study.pdf" target="_blank" rel="noopener">Read the Google Search case study (PDF) ↗</a></div>`)
     },
 
     jaypore: {
