@@ -222,7 +222,7 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
       tags: ['SEO · Competitor research · LinkedIn', 'Real internship work'],
       title: 'Linksoft: an organic distribution system',
       lead: 'At Linksoft Technologies I ran on-page and off-page SEO for a Webflow site and built a repeatable system for publishing and syndicating content, then tracked the results in GA4.',
-      kpis: [['88 → 97', 'On-page SEO score'], ['1.3K → 2.4K', 'Backlinks'], ['10 → 13', 'Domain authority'], ['+4,008', 'LinkedIn followers in 6 months']],
+      kpis: [['88 → 97', 'On-page SEO score'], ['1.3K → 3.9K', 'Backlinks'], ['10 → 13', 'Domain authority'], ['+4,008', 'LinkedIn followers in 6 months']],
       body: block('What I did', list([
           'Keyword mapping, metadata updates, canonical tags and schema markup on the company’s Webflow site.',
           'Researched and scored <b>42+ publishing and syndication platforms</b> by platform fit, backlink value, cost and editorial process.',

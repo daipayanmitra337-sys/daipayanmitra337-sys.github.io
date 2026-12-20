@@ -277,7 +277,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .compare-copy h3 { font-size: clamp(40px, 4.4vw, 62px); line-height: 1; margin: 0 0 14px; }
 .compare-copy p { color: rgba(255,255,255,.7); margin: 0 0 18px; }
 .compare-copy .text-link { color: var(--blue-soft); }
-.compare { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 16/10; background: #fff; user-select: none; }
+.compare { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 1300/616; background: #fff; user-select: none; }
 .compare > img, .compare-before img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
 .compare-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
 .compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
