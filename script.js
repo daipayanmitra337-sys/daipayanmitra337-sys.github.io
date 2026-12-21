@@ -271,7 +271,7 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
           ['assets/work/marshall/s39.jpg', 'Unit economics and scenarios'],
           ['assets/work/marshall/s41.jpg', 'Six risks, six triggers']
         ])) +
-        block('Full deck', `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-india-relaunch-plan.pdf" target="_blank" rel="noopener">Open the 42-slide plan (PDF) ↗</a></div>`) +
+        block('Full deck', `<p>One 56-page PDF: the 42-slide plan, with the Google Search case study placed right after the SEM strategy slides (pages 23–36).</p><div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-campaign.pdf" target="_blank" rel="noopener">Open the full campaign (PDF) ↗</a></div>`) +
         block('Mockup campaign: Google Search', `<div class="case-sub">
           <p>I then took the plan into a real Google Ads account and built its Search lines step by step: a <b>Brand</b> campaign and a <b>Competitor &amp; Alternative</b> campaign, with a third (Category) in progress. Both were published and paused straight away, so no money was spent and there are no performance results.</p>
           <div class="case-facts">
@@ -303,7 +303,7 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
             ['assets/work/marshall/gs13.jpg', 'Quality-check log'],
             ['assets/work/marshall/gs14.jpg', 'Limits and next steps']
           ]).replace('case-gallery', 'case-gallery doc') +
-          `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-google-search-case-study.pdf" target="_blank" rel="noopener">Read the Google Search case study (PDF) ↗</a></div>`)
+          `<div class="case-actions"><a class="btn btn-ink" href="assets/docs/marshall-motif-ii-campaign.pdf#page=23" target="_blank" rel="noopener">Jump to the Search case study (PDF, page 23) ↗</a></div>`)
     },
 
     jaypore: {
