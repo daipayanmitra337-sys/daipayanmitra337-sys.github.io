@@ -199,8 +199,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .proj .ring .r-fill { stroke-dashoffset: 70; }
 .sienna-bg { display: grid; place-items: center; background: radial-gradient(120% 90% at 30% 10%, #6F8F7E, #24362F 60%, #131B19); }
 .sienna-bg span { color: #F2EBDD; font-size: 64px; line-height: .9; text-align: center; transform: translateY(-50px); }
+.badge { display: inline-block; margin-right: 8px; padding: 3px 8px; border-radius: 99px; border: 1px dashed rgba(255,255,255,.45); color: #fff; letter-spacing: .08em; }
+.badge-live { border: 0; background: var(--ring); color: var(--pine); font-weight: 700; }
+.fc-result { position: relative; margin: 10px 0 0; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.14); font-size: 13px; font-weight: 600; line-height: 1.35; color: #fff; }
+.fc-result::before { content: "Result  "; font-family: var(--f-mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ring); }
 .notes-bg { display: flex; flex-direction: column; gap: 10px; padding: 26px; background: linear-gradient(160deg, #DCE3E5, #BFCDD7); }
 .notes-bg span { background: var(--card); color: var(--ink); padding: 12px 14px; border-radius: 14px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 24px -16px rgba(0,0,0,.5); }
+.notes-dark { background: linear-gradient(160deg, #2B3A36, #131B19); }
 .notes-bg span:nth-child(2) { transform: rotate(-2deg) translateX(18px); }
 .notes-bg span:nth-child(3) { transform: rotate(1.5deg); }
 
@@ -211,6 +216,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .disc-ic { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--ink); color: var(--blue-soft); font-size: 20px; margin-bottom: 26px; }
 .disc h3 { font-size: 40px; line-height: 1; margin: 0 0 14px; }
 .disc p { margin: 0 0 18px; color: #33403C; }
+.disc-proof { margin: -8px 0 22px !important; padding: 12px 14px; border-radius: 14px; background: rgba(43,91,255,.08); font-size: 14px; line-height: 1.45; color: var(--ink) !important; }
+.disc-proof b { display: block; margin-bottom: 2px; font-family: var(--f-mono); font-size: 10.5px; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
 .disc ul { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 8px; font-size: 15px; }
 .disc li { padding: 10px 12px; border-radius: 12px; background: rgba(18,24,22,.05); }
 .disc-link { margin-top: auto; font-weight: 600; text-decoration: none; font-size: 15px; }
@@ -273,6 +280,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .stat-lime .ring circle { stroke: rgba(255,255,255,.25); }
 .stat-lime .ring .r-fill { stroke: #fff; }
 
+.about-how { display: grid; gap: 14px; margin: 26px 0 0; }
+.about-how div { padding: 14px 16px; border-radius: 16px; background: rgba(18,24,22,.05); }
+.about-how dt { font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); margin-bottom: 4px; }
+.about-how dd { margin: 0; font-size: 15px; line-height: 1.5; }
+.decisions { margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(24px, 4vw, 60px); align-items: start; }
+.dec-head h3 { font-size: clamp(34px, 3.6vw, 52px); line-height: 1; margin: 0 0 12px; }
+.dec-head p { margin: 0; color: rgba(255,255,255,.65); font-size: 15px; }
+.dec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.dec { border: 1px dashed rgba(255,255,255,.22); border-radius: var(--r); padding: 22px 20px; }
+.dec-v { font-family: var(--f-serif); font-size: clamp(40px, 3.6vw, 54px); line-height: 1; margin: 0 0 12px; color: var(--blue-soft); }
+.dec-v .from { font-size: .42em; color: rgba(255,255,255,.45); font-family: var(--f-sans); vertical-align: middle; }
+.dec-k { margin: 0; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,.72); }
+.compare-note { font-size: 14px; color: rgba(255,255,255,.55) !important; border-left: 2px solid var(--blue-soft); padding-left: 12px; }
+@media (max-width: 900px) { .decisions { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .dec-grid { grid-template-columns: 1fr; } }
 .compare-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(24px, 4vw, 60px); align-items: center; margin-top: clamp(50px, 7vw, 90px); }
 .compare-copy h3 { font-size: clamp(40px, 4.4vw, 62px); line-height: 1; margin: 0 0 14px; }
 .compare-copy p { color: rgba(255,255,255,.7); margin: 0 0 18px; }

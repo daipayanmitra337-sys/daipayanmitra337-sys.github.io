@@ -232,11 +232,49 @@ Profit per order           = ₹612.50  → max affordable CPA</div>`) +
         ])) +
         block('Proof', g([
           ['assets/work/proof-seo-before.jpg', 'Ubersuggest at the start'],
-          ['assets/work/proof-seo-after.jpg', 'Ubersuggest later on'],
+          ['assets/work/compare-after.jpg', 'Ubersuggest later on'],
           ['assets/work/proof-li-apr.jpg', 'LinkedIn followers, April 2026'],
           ['assets/work/proof-li-6mo.jpg', 'LinkedIn followers, Apr–Sep 2026']
         ])) +
         block('Writing for the brand', '<p>Several LinkedIn posts and the 8-slide carousel in the Creatives section were made for this account. You can read them in the writing library.</p>')
+    },
+
+    competitors: {
+      tags: ['Market research · B2B positioning', 'Internship · Linksoft Technologies'],
+      title: 'Linksoft: mapping 20+ competitors',
+      lead: 'Linksoft sells technical leadership, system modernization, Workato integration and an AI hiring product (Lemonvolt). I mapped who it really competes with in each of those lines, then turned the map into gaps the brand could own.',
+      kpis: [['20+', 'Competitors mapped'], ['8', 'Service lines compared'], ['3', 'Market gaps found'], ['5', 'Rivals flagged to watch']],
+      body: block('What I found', list([
+          '<b>The two biggest threats:</b> Tonic3, which matches Linksoft almost service for service at a larger scale, and Workday Paradox, which now has Workday’s global sales reach behind it.',
+          '<b>Language that has stopped standing out:</b> “fractional leadership” and “AI transformation” now appear across most competitors, so they no longer set Linksoft apart.',
+          '<b>Where hiring tech is heading:</b> Paradox, Humanly and HireVue are all moving towards voice and chat screening, the space Lemonvolt’s three agents already cover.'
+        ])) +
+        block('Three gaps Linksoft could own', list([
+          '<b>Vendor-neutral integration advice:</b> rivals support several platforms, so a Workato-only partner can reframe as “we pick the right platform for you”.',
+          '<b>Mid-market AI hiring:</b> enterprise platforms charge $15K–250K+ a year, which leaves smaller companies under-served.',
+          '<b>One partner for three needs:</b> none of the 20 rivals offers leadership, automation and an AI hiring product together.'
+        ])) +
+        block('How it was used', '<p>The positioning gaps and the “stop saying this” list fed the LinkedIn content pillars for the company and founder accounts. Headcounts and client lists from third-party data are marked for manual verification in the sheet.</p>')
+    },
+
+    offpage: {
+      tags: ['Off-page SEO · Content distribution', 'Internship · Linksoft Technologies'],
+      title: 'Linksoft: an off-page SEO programme',
+      lead: 'To grow Linksoft’s authority and referral traffic, I researched where its content could be published, then built a 30-day plan to get it there without hurting the original pages.',
+      notice: 'This is the research and the plan. The 30-day figures are targets set for the programme, not results.',
+      kpis: [['42', 'Platforms vetted'], ['12', 'Top-priority targets'], ['30', 'Editor pitches planned'], ['5', 'Original articles planned']],
+      body: block('The research', list([
+          'Vetted <b>42 publishing platforms</b> across tech media, HR publications, syndication sites, journalist-query services and directories.',
+          'Scored each one on authority, traffic, link policy, cost, difficulty and turnaround, with a suggested article angle for each.',
+          'Ranked them into priorities: the 12 best-fit targets in weeks 1–2, the rest later.'
+        ])) +
+        block('The plan', list([
+          'A day-by-day <b>30-day calendar</b>, from tracking set-up and profiles to pitches, follow-ups and a final report.',
+          '<b>Canonical-first syndication:</b> the blog is republished only where the original can be marked as the source, so copies never compete with it.',
+          '<b>Link hygiene:</b> varied anchor text and links to deep pages, not just the homepage.',
+          'A <b>UTM convention</b> and a weekly KPI tracker, so every placement can be credited in GA4.'
+        ])) +
+        block('Targets set', '<p>30 pitches, 8–10 live placements, 12–15 new referring domains and 300+ referral sessions in 30 days. The plan expects domain authority to move slowly (+1 to 3 in the first month), so it judges month one on acceptance rate and referring domains.</p>')
     },
 
     marshall: {
